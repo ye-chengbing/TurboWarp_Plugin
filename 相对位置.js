@@ -8,10 +8,10 @@
 /* generated l10n code */
 Scratch.translate.setup({
     "zh-cn": {
+        "Some numbers": "数值",
         "_width": "宽度",
         "_height": "高度",
         "_stage [dimension]": "舞台的[dimension]",
-        "_set stage size width: [width] height: [height]": "将舞台大小设为宽[width] 高[height]"
     }
 });
 /* end generated l10n code */
@@ -20,14 +20,14 @@ Scratch.translate.setup({
   "use strict";
 
   if (!Scratch.extensions.unsandboxed) {
-    throw new Error("Runtime Options extension needs to be run unsandboxed");
+    throw new Error("Some numbers extension needs to be run unsandboxed");
   }
 
-  class RuntimeOptions {
+  class SomeNumbers {
     getInfo() {
       return {
-        id: "runtimeoptions",
-        name: Scratch.translate("Runtime Options"),
+        id: "Some numbers",
+        name: Scratch.translate("Some numbers"),
         color1: "#8c9abf",
         color2: "#7d8aab",
         color3: "#6f7b99",
@@ -41,21 +41,6 @@ Scratch.translate.setup({
                 type: Scratch.ArgumentType.STRING,
                 defaultValue: "width",
                 menu: "dimension",
-              },
-            },
-          },
-          {
-            opcode: "setDimensions",
-            text: Scratch.translate("set stage size width: [width] height: [height]"),
-            blockType: Scratch.BlockType.COMMAND,
-            arguments: {
-              width: {
-                type: Scratch.ArgumentType.NUMBER,
-                defaultValue: "480",
-              },
-              height: {
-                type: Scratch.ArgumentType.NUMBER,
-                defaultValue: "360",
               },
             },
           },
@@ -85,12 +70,6 @@ Scratch.translate.setup({
         return Scratch.vm.runtime.stageHeight;
       }
       return 0;
-    }
-
-    setDimensions({ width, height }) {
-      width = Scratch.Cast.toNumber(width);
-      height = Scratch.Cast.toNumber(height);
-      Scratch.vm.setStageSize(width, height);
     }
   }
 
