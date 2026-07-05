@@ -132,7 +132,7 @@ Scratch.translate.setup({
       const p = Scratch.Cast.toNumber(percent);
       const w = Scratch.vm.runtime.stageWidth;
       const h = Scratch.vm.runtime.stageHeight;
-      return (w * h / 10000) * p;
+      return (w * h / 100000) * p;
     }
   }
 
