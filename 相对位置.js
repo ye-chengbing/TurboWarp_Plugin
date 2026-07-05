@@ -1,7 +1,8 @@
-// Name: Runtime Options (精简版 - 仅舞台尺寸)
-// ID: runtimeoptions
-// Description: 获取和修改舞台的宽度与高度
-// By: GarboMuffin (修改)
+// Name: Some values relative to the window
+// ID: Some_values_relative_to_the_window
+// Description: Some values relative to the window
+// By: GarboMuffin
+// Modified by: Ye Chengbing
 // License: MIT AND MPL-2.0
 
 /* generated l10n code */
