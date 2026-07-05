@@ -32,7 +32,7 @@ Scratch.translate.setup({
         name: Scratch.translate("Some numbers"),
         color1: "#8c9abf",
         color2: "#7d8aab",
-        color3: "#6f7b99",
+        color3: "#5e677d",
         blocks: [
           // 原积木：获取舞台宽/高
           {
