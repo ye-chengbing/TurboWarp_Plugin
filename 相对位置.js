@@ -26,7 +26,7 @@ Scratch.translate.setup({
   class SomeNumbers {
     getInfo() {
       return {
-        id: "Some numbers",
+        id: "some_numbers",
         name: Scratch.translate("Some numbers"),
         color1: "#8c9abf",
         color2: "#7d8aab",
