@@ -14,7 +14,6 @@ Scratch.translate.setup({
         "_stage [dimension]": "舞台的[dimension]",
         "_x of stage [percent]%": "舞台的x的[percent]%",
         "_y of stage [percent]%": "舞台的y的[percent]%",
-        "_size of stage [percent]%": "舞台的大小的[percent]%"
     }
 });
 /* end generated l10n code */
@@ -72,18 +71,6 @@ Scratch.translate.setup({
               },
             },
           },
-          // 新增：舞台的大小的()%
-          {
-            opcode: "getSizePercent",
-            text: Scratch.translate("size of stage [percent]%"),
-            blockType: Scratch.BlockType.REPORTER,
-            arguments: {
-              percent: {
-                type: Scratch.ArgumentType.NUMBER,
-                defaultValue: 100,
-              },
-            },
-          },
         ],
         menus: {
           dimension: {
@@ -125,14 +112,6 @@ Scratch.translate.setup({
       const p = Scratch.Cast.toNumber(percent);
       const h = Scratch.vm.runtime.stageHeight;
       return (h / 100) * p - (h / 2);
-    }
-
-    // 新增：舞台的大小的()%
-    getSizePercent({ percent }) {
-      const p = Scratch.Cast.toNumber(percent);
-      const w = Scratch.vm.runtime.stageWidth;
-      const h = Scratch.vm.runtime.stageHeight;
-      return (w * h / 100000) * p;
     }
   }
 
