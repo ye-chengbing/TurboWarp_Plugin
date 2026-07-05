@@ -73,5 +73,5 @@ Scratch.translate.setup({
     }
   }
 
-  Scratch.extensions.register(new RuntimeOptions());
+  Scratch.extensions.register(new SomeNumbers());
 })(Scratch);
